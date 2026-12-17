@@ -1,0 +1,6 @@
+{
+  "name": "Dong Lee — Electronic Profile & Concept Lookbook",
+  "description": "Profile điện tử và thư viện tham khảo concept hình ảnh, video của Đạo diễn & Nhiếp ảnh nghệ thuật Dong Lee (DLee Concept Studio).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
