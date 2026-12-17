@@ -56,7 +56,7 @@ export const PROFILE_INFO = {
   closingQuote: 'Sáng tạo không giới hạn — Cùng bạn tạo nên những giá trị bền vững!',
   phone: '0392277018',
   phoneDisplay: '0392 277 018',
-  email: 'ledong9801@gmail.com',
+  email: 'aphoto8888@gmail.com',
   location: 'Đà Nẵng, Việt Nam',
   portraitSrc: '/assets/cv/le_ngoc_dong_portrait.webp',
   bio: 'Tôi là một người đam mê truyền thông, người sáng tạo video và hình ảnh với 5 năm kinh nghiệm thực chiến trong lĩnh vực sản xuất hình ảnh, video và truyền thông đa phương tiện. Với tư duy sáng tạo, khả năng kể chuyện bằng hình ảnh từ quay phim, dựng phim đến xây dựng nội dung thương hiệu và đào tạo kỹ năng truyền thông cho cộng đồng, mục tiêu của tôi là kiến tạo những sản phẩm giàu giá trị và truyền cảm hứng cho thế hệ trẻ.',
